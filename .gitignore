@@ -1,0 +1,21 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+*.tmp
+~$*
+
+# Local Skills Manager metadata is not part of the repository.
+/.skills-manager/
+/.skills-manager.lock
+
+# Upstream skills are linked in README only; never store copies here.
+/codex-with-chatgpt/
+/find-skills/
+/manage-skills/
+/grill-me/
+/grill-with-docs/
+/tdd/
+/triage/

@@ -1,0 +1,7 @@
+interface:
+  display_name: "SAR 与 TFL 核对"
+  short_description: "以最新 TFL 为基准复核 SAR 数值、口径与结论，输出精简批注版"
+  default_prompt: "使用 $sar-tfl-review 以最新 TFL 为基准复核这份统计分析报告，列出报告侧差异并在报告副本上生成精简批注版。"
+
+policy:
+  allow_implicit_invocation: true
